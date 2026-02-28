@@ -1,0 +1,30 @@
+=== GA Run 10 Summary ===
+
+RAW Objective (OPL-compatible):  0.099354
+Penalty Amount:                   0.000000
+Fitness (GA selection):            0.099354
+
+Feasibility Summary:
+  Feasible:                    True
+  Max battery violation:       0.000000 kWh
+  Battery violations count:     0
+  All customers visited:        True
+  Returns to depot:             True
+Objective Value (legacy):         0.099354
+
+Total Travel Time:         1.8924 hours (113.54 min)
+Total Distance:            78.5900 km
+Total Energy Consumed:     13.4204 kWh
+Total Energy Charged (SC): 0.0000 kWh
+Total Energy Charged (DWC):0.0000 kWh
+Final Battery:             86.5796 kWh (86.6%)
+Packages Delivered:        5
+
+Route Sequence: D -> 2 -> 3 -> 4 -> L1 -> L2 -> L3 -> L4 -> L5 -> L4 -> L3 -> L1 -> 4 -> 3 -> 2 -> D
+
+SoC Trail: D(100.0%) -> 2(98.8%) -> 3(98.0%) -> 4(97.0%) -> L1(95.9%) -> L2(95.1%) -> L3(94.5%) -> L4(93.6%) -> L5(93.0%) -> L4(92.4%) -> L3(91.6%) -> L1(90.6%) -> 4(89.6%) -> 3(88.6%) -> 2(87.8%) -> D(86.6%)
+
+Energy Consumption Trail: D - 1.2 kWh > 2 - 0.8 kWh > 3 - 1.0 kWh > 4 - 1.1 kWh > L1 - 0.8 kWh > L2 - 0.6 kWh > L3 - 0.9 kWh > L4 - 0.6 kWh > L5 - 0.6 kWh > L4 - 0.9 kWh > L3 - 1.0 kWh > L1 - 1.0 kWh > 4 - 1.0 kWh > 3 - 0.8 kWh > 2 - 1.2 kWh > D
+
+Travel Time Trail: D - 10.95 min > 2 - 7.91 min > 3 - 7.06 min > 4 - 9.58 min > L1 - 6.14 min > L2 - 5.03 min > L3 - 6.34 min > L4 - 5.47 min > L5 - 5.47 min > L4 - 6.34 min > L3 - 7.73 min > L1 - 9.58 min > 4 - 7.06 min > 3 - 7.91 min > 2 - 10.95 min > D
+

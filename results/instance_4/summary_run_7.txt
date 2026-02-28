@@ -1,0 +1,20 @@
+=== GA Run 7 Summary ===
+
+Fitness:                   13.040918
+Feasible:                  True
+Total Travel Time:         2.9797 hours (178.78 min)
+Total Distance:            136.0000 km
+Total Energy Consumed:     28.5906 kWh
+Total Energy Charged (SC): 0.0000 kWh
+Total Energy Charged (DWC):5.7800 kWh
+Final Battery:             77.1894 kWh (77.2%)
+Packages Delivered:        5
+
+Route Sequence: D -> 1 -> Ns1 -> Ne1 -> L1 -> Ne1 -> 4 -> CS2 -> L4 -> CS2 -> 4 -> 5 -> 3 -> 2 -> CS1 -> L2 -> CS1 -> 2 -> 3 -> L3 -> 3 -> 5 -> Ns2 -> Ne2 -> L5 -> D
+
+SoC Trail: D(100.0%) -> 1(97.7%) -> Ns1(96.6%) -> Ne1(97.2%) -> L1(96.8%) -> Ne1(96.4%) -> 4(95.0%) -> CS2(94.2%) -> L4(93.5%) -> CS2(92.9%) -> 4(92.1%) -> 5(91.3%) -> 3(90.2%) -> 2(89.6%) -> CS1(88.4%) -> L2(87.7%) -> CS1(86.9%) -> 2(85.8%) -> 3(85.2%) -> L3(84.3%) -> 3(83.4%) -> 5(82.3%) -> Ns2(81.4%) -> Ne2(81.9%) -> L5(81.4%) -> D(77.2%)
+
+Energy Consumption Trail: D - 2.3 kWh > 1 - 1.1 kWh > Ns1 - 2.8 kWh > Ne1 - 0.4 kWh > L1 - 0.4 kWh > Ne1 - 1.4 kWh > 4 - 0.8 kWh > CS2 - 0.6 kWh > L4 - 0.6 kWh > CS2 - 0.8 kWh > 4 - 0.8 kWh > 5 - 1.1 kWh > 3 - 0.6 kWh > 2 - 1.1 kWh > CS1 - 0.8 kWh > L2 - 0.8 kWh > CS1 - 1.1 kWh > 2 - 0.6 kWh > 3 - 0.9 kWh > L3 - 0.9 kWh > 3 - 1.1 kWh > 5 - 0.8 kWh > Ns2 - 2.0 kWh > Ne2 - 0.5 kWh > L5 - 4.2 kWh > D
+
+Travel Time Trail: D - 9.60 min > 1 - 4.80 min > Ns1 - 12.00 min > Ne1 - 3.79 min > L1 - 3.79 min > Ne1 - 6.00 min > 4 - 3.60 min > CS2 - 7.06 min > L4 - 7.06 min > CS2 - 3.60 min > 4 - 10.29 min > 5 - 4.80 min > 3 - 8.00 min > 2 - 4.80 min > CS1 - 9.00 min > L2 - 9.00 min > CS1 - 4.80 min > 2 - 8.00 min > 3 - 9.33 min > L3 - 9.33 min > 3 - 4.80 min > 5 - 3.60 min > Ns2 - 8.40 min > Ne2 - 5.33 min > L5 - 18.00 min > D
+

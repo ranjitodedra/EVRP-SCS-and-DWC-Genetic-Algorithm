@@ -1,0 +1,31 @@
+=== Aggregate Results Across All Runs ===
+
+Number of runs:   1
+
+--- Fitness Statistics (GA selection) ---
+Best fitness:     -2.715291
+Worst fitness:    -2.715291
+Mean fitness:     -2.715291
+Std fitness:      0.000000
+
+--- Raw Objective Statistics (OPL-compatible) ---
+Best raw objective:     -2.715291
+Worst raw objective:    -2.715291
+Mean raw objective:     -2.715291
+
+--- Best Solution ---
+From run:               1
+RAW Objective (OPL-compatible):  -2.715291
+Penalty Amount:                   0.000000
+Fitness (GA selection):            -2.715291
+Feasibility:                      True
+  Max battery violation:         0.000000 kWh
+  Battery violations count:       0
+Total Travel Time:      1.5183 hours (91.10 min)
+Total Distance:         60.7700 km
+Total Energy Consumed:  11.6599 kWh
+Energy Charged (SC):    0.0000 kWh
+Energy Charged (DWC):   2.9954 kWh
+Final Battery:          91.3355 kWh (91.3%)
+Packages Delivered:     6
+Route: D -> 2 -> 4 -> 5 -> L1 -> L2 -> L3 -> L4 -> L5 -> L6 -> 1 -> D

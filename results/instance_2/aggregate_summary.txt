@@ -1,0 +1,19 @@
+=== Aggregate Results Across All Runs ===
+
+Number of runs:   1
+Best fitness:     -2.802628
+Worst fitness:    -2.802628
+Mean fitness:     -2.802628
+Std fitness:      0.000000
+
+--- Best Solution ---
+From run:               1
+Feasible:               True
+Total Travel Time:      1.0956 hours (65.73 min)
+Total Distance:         50.0000 km
+Total Energy Consumed:  10.4311 kWh
+Energy Charged (SC):    0.0000 kWh
+Energy Charged (DWC):   0.0000 kWh
+Final Battery:          89.5689 kWh (89.6%)
+Packages Delivered:     2
+Route: D -> L2 -> CS1 -> 1 -> L1 -> 1 -> D

@@ -1,0 +1,20 @@
+=== GA Run 1 Summary ===
+
+Fitness:                   -3.921082
+Feasible:                  True
+Total Travel Time:         1.1139 hours (66.83 min)
+Total Distance:            51.0000 km
+Total Energy Consumed:     11.0085 kWh
+Total Energy Charged (SC): 0.0000 kWh
+Total Energy Charged (DWC):0.0000 kWh
+Final Battery:             88.9915 kWh (89.0%)
+Packages Delivered:        2
+
+Route Sequence: D -> L2 -> CS1 -> 2 -> Ne1 -> L1 -> Ne1 -> 2 -> 1 -> D
+
+SoC Trail: D(100.0%) -> L2(97.5%) -> CS1(96.6%) -> 2(95.2%) -> Ne1(94.4%) -> L1(93.9%) -> Ne1(93.4%) -> 2(92.5%) -> 1(91.8%) -> D(89.0%)
+
+Energy Consumption Trail: D - 2.5 kWh > L2 - 0.9 kWh > CS1 - 1.4 kWh > 2 - 0.8 kWh > Ne1 - 0.5 kWh > L1 - 0.5 kWh > Ne1 - 0.8 kWh > 2 - 0.8 kWh > 1 - 2.8 kWh > D
+
+Travel Time Trail: D - 10.80 min > L2 - 9.88 min > CS1 - 6.00 min > 2 - 3.60 min > Ne1 - 5.33 min > L1 - 5.33 min > Ne1 - 3.60 min > 2 - 10.29 min > 1 - 12.00 min > D
+
