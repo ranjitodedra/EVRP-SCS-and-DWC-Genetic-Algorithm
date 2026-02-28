@@ -3,6 +3,8 @@
 import random
 import copy
 import statistics
+import os
+import multiprocessing
 from typing import List, Tuple, Optional
 
 import config
@@ -90,9 +92,37 @@ def swap_mutation(chrom: List[str], rng: random.Random) -> List[str]:
 # =====================================================================
 # Evaluate population
 # =====================================================================
+def _eval_one(chrom, graph):
+    """Evaluate a single chromosome — top-level function for pickling."""
+    rr = decode(chrom, graph)
+    return (rr.fitness, rr)
+
+
+def _get_num_workers():
+    """Return the worker count to use for multiprocessing pools."""
+    if config.NUM_WORKERS is not None:
+        return config.NUM_WORKERS
+    cpu = os.cpu_count() or 1
+    return max(1, cpu)
+
+
 def evaluate_population(population: List[List[str]],
                         graph: Graph) -> List[Tuple[float, RouteResult]]:
     """Return list of (fitness, RouteResult) for every chromosome."""
+    if config.USE_PARALLEL and len(population) > 1:
+        workers = min(_get_num_workers(), len(population))
+        try:
+            with multiprocessing.Pool(processes=workers) as pool:
+                results = pool.starmap(
+                    _eval_one,
+                    [(chrom, graph) for chrom in population]
+                )
+            return results
+        except Exception:
+            # Fall back to sequential on any multiprocessing error
+            pass
+
+    # Sequential path (original behavior)
     results = []
     for chrom in population:
         rr = decode(chrom, graph)
@@ -236,6 +266,14 @@ def evolve(graph: Graph,
 # =====================================================================
 # Multiple independent runs
 # =====================================================================
+def _run_one(args):
+    """Execute a single GA run — top-level function for pickling."""
+    graph, run_idx, base_seed, verbose, kwargs = args
+    seed = base_seed + run_idx
+    best, log = evolve(graph, seed=seed, verbose=verbose, **kwargs)
+    return (run_idx, best, log)
+
+
 def run_independent(graph: Graph,
                     n_runs: int = config.INDEPENDENT_RUNS,
                     base_seed: int = config.RANDOM_SEED,
@@ -249,8 +287,38 @@ def run_independent(graph: Graph,
     all_results : list[(RouteResult, list[dict])]
         Each entry is (best_result, gen_log) from one run.
     """
-    all_results = []
+    if config.PARALLEL_RUNS and n_runs > 1:
+        workers = min(_get_num_workers(), n_runs)
+        # Suppress per-generation output in parallel (interleaved stdout)
+        run_verbose = False
+        if verbose:
+            print(f"\n  Running {n_runs} independent GA runs in parallel "
+                  f"({workers} workers) ...")
 
+        try:
+            task_args = [
+                (graph, run, base_seed, run_verbose, kwargs)
+                for run in range(n_runs)
+            ]
+            with multiprocessing.Pool(processes=workers) as pool:
+                raw = pool.map(_run_one, task_args)
+
+            # Sort by run index to preserve deterministic ordering
+            raw.sort(key=lambda t: t[0])
+            all_results = []
+            for run_idx, best, log in raw:
+                if verbose:
+                    print(f"  Run {run_idx + 1}/{n_runs}  "
+                          f"best fitness: {best.fitness:.4f}  "
+                          f"feasible: {best.is_feasible}")
+                all_results.append((best, log))
+            return all_results
+        except Exception:
+            if verbose:
+                print("  Parallel runs failed, falling back to sequential ...")
+
+    # Sequential path (original behavior)
+    all_results = []
     for run in range(n_runs):
         seed = base_seed + run
         if verbose:

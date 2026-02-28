@@ -72,3 +72,10 @@ INDEPENDENT_RUNS = 10
 # =============================================================================
 PENALTY_BATTERY_DEAD = 99999     # battery drops below 0
 PENALTY_UNREACHABLE = 99999      # cannot reach next node or depot
+
+# =============================================================================
+# Parallelization
+# =============================================================================
+USE_PARALLEL   = True           # True = parallel chromosome evaluation
+NUM_WORKERS    = None            # None = auto-detect (os.cpu_count())
+PARALLEL_RUNS  = True           # True = run independent GA runs in parallel

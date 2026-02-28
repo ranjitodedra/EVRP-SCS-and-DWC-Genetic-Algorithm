@@ -1,6 +1,6 @@
 === Aggregate Results Across All Runs ===
 
-Number of runs:   1
+Number of runs:   2
 
 --- Fitness Statistics (GA selection) ---
 Best fitness:     -3.102858

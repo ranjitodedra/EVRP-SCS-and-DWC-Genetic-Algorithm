@@ -1,8 +1,17 @@
 === GA Run 1 Summary ===
 
-Objective Value:           -2.648855
-Fitness:                   -2.648855
-Feasible:                  True
+RAW Objective (OPL-compatible):  -2.648855
+Penalty Amount:                   0.000000
+Fitness (GA selection):            -2.648855
+
+Feasibility Summary:
+  Feasible:                    True
+  Max battery violation:       0.000000 kWh
+  Battery violations count:     0
+  All customers visited:        True
+  Returns to depot:             True
+Objective Value (legacy):         -2.648855
+
 Total Travel Time:         0.2000 hours (12.00 min)
 Total Distance:            10.0000 km
 Total Energy Consumed:     3.4084 kWh
