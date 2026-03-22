@@ -1,8 +1,8 @@
 === GA Run 10 Summary ===
 
-RAW Objective (OPL-compatible):  -2.168089
+RAW Objective (OPL-compatible):  -3.417364
 Penalty Amount:                   0.000000
-Fitness (GA selection):            -2.168089
+Fitness (GA selection):            -3.417364
 
 Feasibility Summary:
   Feasible:                    True
@@ -10,21 +10,21 @@ Feasibility Summary:
   Battery violations count:     0
   All customers visited:        True
   Returns to depot:             True
-Objective Value (legacy):         -2.168089
+Objective Value (legacy):         -3.417364
 
-Total Travel Time:         1.4968 hours (89.81 min)
-Total Distance:            58.2900 km
-Total Energy Consumed:     10.6204 kWh
+Total Travel Time:         1.3957 hours (83.74 min)
+Total Distance:            61.2100 km
+Total Energy Consumed:     12.8495 kWh
 Total Energy Charged (SC): 0.0000 kWh
-Total Energy Charged (DWC):1.9312 kWh
-Final Battery:             91.3108 kWh (91.3%)
+Total Energy Charged (DWC):4.4778 kWh
+Final Battery:             91.6283 kWh (91.6%)
 Packages Delivered:        6
 
-Route Sequence: D -> 1 -> L5 -> L6 -> L1 -> L2 -> L3 -> L4 -> L5 -> 1 -> D
+Route Sequence: D -> 1 -> 4 -> L3 -> L4 -> L6 -> CS3 -> L2 -> L1 -> L5 -> 2 -> D
 
-SoC Trail: D(100.0%) -> 1(99.3%) -> L5(98.5%) -> L6(97.3%) -> L1(96.0%) -> L2(94.8%) -> L3(94.8%) -> L4(94.0%) -> L5(92.7%) -> 1(92.0%) -> D(91.3%)
+SoC Trail: D(100.0%) -> 1(98.6%) -> 4(98.0%) -> L3(97.3%) -> L4(97.3%) -> L6(97.2%) -> CS3(96.2%) -> L2(95.3%) -> L1(94.7%) -> L5(93.6%) -> 2(93.0%) -> D(91.6%)
 
-Energy Consumption Trail: D - 0.7 kWh > 1 - 0.8 kWh > L5 - 1.2 kWh > L6 - 1.3 kWh > L1 - 1.2 kWh > L2 - 1.9 kWh > L3 - 0.8 kWh > L4 - 1.2 kWh > L5 - 0.8 kWh > 1 - 0.7 kWh > D
+Energy Consumption Trail: D - 1.4 kWh > 1 - 0.6 kWh > 4 - 0.8 kWh > L3 - 2.8 kWh > L4 - 1.8 kWh > L6 - 1.1 kWh > CS3 - 0.9 kWh > L2 - 0.6 kWh > L1 - 1.1 kWh > L5 - 0.6 kWh > 2 - 1.3 kWh > D
 
-Travel Time Trail: D - 7.62 min > 1 - 10.05 min > L5 - 10.57 min > L6 - 9.49 min > L1 - 10.34 min > L2 - 6.82 min > L3 - 7.16 min > L4 - 10.09 min > L5 - 10.05 min > 1 - 7.62 min > D
+Travel Time Trail: D - 11.23 min > 1 - 3.93 min > 4 - 5.13 min > L3 - 9.59 min > L4 - 6.22 min > L6 - 8.70 min > CS3 - 6.42 min > L2 - 4.21 min > L1 - 10.94 min > L5 - 6.16 min > 2 - 11.23 min > D
 

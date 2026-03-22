@@ -1,0 +1,30 @@
+=== GA Run 7 Summary ===
+
+RAW Objective (OPL-compatible):  184.284953
+Penalty Amount:                   0.000000
+Fitness (GA selection):            184.284953
+
+Feasibility Summary:
+  Feasible:                    True
+  Max battery violation:       0.000000 kWh
+  Battery violations count:     0
+  All customers visited:        True
+  Returns to depot:             True
+Objective Value (legacy):         184.284953
+
+Total Travel Time:         7.6347 hours (458.08 min)
+Total Distance:            304.6500 km
+Total Energy Consumed:     59.0496 kWh
+Total Energy Charged (SC): 0.0000 kWh
+Total Energy Charged (DWC):13.7258 kWh
+Final Battery:             54.6762 kWh (54.7%)
+Packages Delivered:        24
+
+Route Sequence: D -> 1 -> L4 -> L24 -> L3 -> 14 -> L11 -> L10 -> L9 -> L10 -> CS4 -> L14 -> L2 -> L12 -> 20 -> CS8 -> 11 -> L20 -> 12 -> 16 -> 23 -> L15 -> CS5 -> 16 -> 12 -> L20 -> CS10 -> 17 -> L17 -> L18 -> L17 -> L19 -> 15 -> L5 -> L8 -> 9 -> L7 -> CS11 -> L23 -> L13 -> L23 -> 12 -> L20 -> CS10 -> L21 -> L6 -> 17 -> CS10 -> L16 -> CS8 -> L22 -> L2 -> L12 -> CS7 -> 18 -> L1 -> L9 -> L10 -> 2 -> D
+
+SoC Trail: D(100.0%) -> 1(99.3%) -> L4(98.5%) -> L24(97.4%) -> L3(96.8%) -> 14(96.7%) -> L11(95.9%) -> L10(95.1%) -> L9(94.5%) -> L10(93.8%) -> CS4(92.5%) -> L14(92.3%) -> L2(91.3%) -> L12(90.7%) -> 20(90.7%) -> CS8(89.7%) -> 11(89.1%) -> L20(88.2%) -> 12(87.0%) -> 16(86.2%) -> 23(86.2%) -> L15(85.3%) -> CS5(84.1%) -> 16(83.2%) -> 12(82.4%) -> L20(81.3%) -> CS10(79.9%) -> 17(78.9%) -> L17(78.1%) -> L18(77.2%) -> L17(76.4%) -> L19(76.3%) -> 15(75.7%) -> L5(74.6%) -> L8(73.9%) -> 9(73.2%) -> L7(72.5%) -> CS11(72.4%) -> L23(71.9%) -> L13(71.1%) -> L23(70.2%) -> 12(69.5%) -> L20(68.4%) -> CS10(67.1%) -> L21(66.0%) -> L6(65.5%) -> 17(64.9%) -> CS10(63.9%) -> L16(62.4%) -> CS8(61.0%) -> L22(60.2%) -> L2(59.4%) -> L12(58.9%) -> CS7(58.3%) -> 18(57.7%) -> L1(56.4%) -> L9(56.4%) -> L10(55.8%) -> 2(55.4%) -> D(54.7%)
+
+Energy Consumption Trail: D - 0.7 kWh > 1 - 0.8 kWh > L4 - 1.1 kWh > L24 - 0.6 kWh > L3 - 1.4 kWh > 14 - 0.8 kWh > L11 - 0.8 kWh > L10 - 0.6 kWh > L9 - 0.6 kWh > L10 - 1.4 kWh > CS4 - 2.8 kWh > L14 - 1.0 kWh > L2 - 0.6 kWh > L12 - 1.7 kWh > 20 - 1.0 kWh > CS8 - 0.7 kWh > 11 - 0.9 kWh > L20 - 1.1 kWh > 12 - 0.8 kWh > 16 - 2.3 kWh > 23 - 0.8 kWh > L15 - 1.2 kWh > CS5 - 1.0 kWh > 16 - 0.8 kWh > 12 - 1.1 kWh > L20 - 1.4 kWh > CS10 - 1.0 kWh > 17 - 0.8 kWh > L17 - 0.9 kWh > L18 - 0.9 kWh > L17 - 1.8 kWh > L19 - 0.6 kWh > 15 - 1.1 kWh > L5 - 0.7 kWh > L8 - 0.7 kWh > 9 - 0.8 kWh > L7 - 1.8 kWh > CS11 - 0.6 kWh > L23 - 0.8 kWh > L13 - 0.8 kWh > L23 - 0.7 kWh > 12 - 1.1 kWh > L20 - 1.3 kWh > CS10 - 1.0 kWh > L21 - 0.5 kWh > L6 - 0.6 kWh > 17 - 1.0 kWh > CS10 - 1.5 kWh > L16 - 1.5 kWh > CS8 - 0.8 kWh > L22 - 0.8 kWh > L2 - 0.6 kWh > L12 - 0.6 kWh > CS7 - 0.6 kWh > 18 - 1.2 kWh > L1 - 2.4 kWh > L9 - 0.6 kWh > L10 - 0.5 kWh > 2 - 0.7 kWh > D
+
+Travel Time Trail: D - 7.62 min > 1 - 10.05 min > L4 - 9.92 min > L24 - 6.11 min > L3 - 4.63 min > 14 - 9.04 min > L11 - 5.47 min > L10 - 4.47 min > L9 - 4.47 min > L10 - 11.82 min > CS4 - 9.43 min > L14 - 9.89 min > L2 - 5.93 min > L12 - 5.63 min > 20 - 5.93 min > CS8 - 6.68 min > 11 - 7.69 min > L20 - 13.90 min > 12 - 5.17 min > 16 - 7.98 min > 23 - 8.64 min > L15 - 9.97 min > CS5 - 10.98 min > 16 - 5.17 min > 12 - 13.90 min > L20 - 11.33 min > CS10 - 6.66 min > 17 - 5.26 min > L17 - 9.44 min > L18 - 9.44 min > L17 - 6.01 min > L19 - 5.42 min > 15 - 7.40 min > L5 - 7.41 min > L8 - 8.79 min > 9 - 6.04 min > L7 - 6.32 min > CS11 - 4.76 min > L23 - 8.12 min > L13 - 8.12 min > L23 - 5.78 min > 12 - 13.90 min > L20 - 11.33 min > CS10 - 7.61 min > L21 - 5.31 min > L6 - 5.01 min > 17 - 6.66 min > CS10 - 9.70 min > L16 - 10.32 min > CS8 - 5.71 min > L22 - 8.56 min > L2 - 5.93 min > L12 - 6.28 min > CS7 - 6.08 min > 18 - 12.81 min > L1 - 8.44 min > L9 - 4.47 min > L10 - 5.52 min > 2 - 7.62 min > D
+

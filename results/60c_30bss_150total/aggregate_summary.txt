@@ -1,0 +1,31 @@
+=== Aggregate Results Across All Runs ===
+
+Number of runs:   10
+
+--- Fitness Statistics (GA selection) ---
+Best fitness:     2852.705951
+Worst fitness:    4166.896516
+Mean fitness:     3427.091704
+Std fitness:      403.803094
+
+--- Raw Objective Statistics (OPL-compatible) ---
+Best raw objective:     2852.705951
+Worst raw objective:    4166.896516
+Mean raw objective:     3427.091704
+
+--- Best Solution ---
+From run:               7
+RAW Objective (OPL-compatible):  2852.705951
+Penalty Amount:                   0.000000
+Fitness (GA selection):            2852.705951
+Feasibility:                      True
+  Max battery violation:         0.000000 kWh
+  Battery violations count:       0
+Total Travel Time:      28.4563 hours (1707.38 min)
+Total Distance:         1097.0000 km
+Total Energy Consumed:  212.4907 kWh
+Energy Charged (SC):    102.7107 kWh
+Energy Charged (DWC):   29.2944 kWh
+Final Battery:          19.5144 kWh (19.5%)
+Packages Delivered:     60
+Route: D -> 1 -> 45 -> CS8 -> 50 -> L14 -> CS10 -> L47 -> L51 -> L60 -> L52 -> 33 -> CS21 -> L11 -> L49 -> L1 -> 39 -> CS21 -> L9 -> 32 -> CS25 -> L31 -> L19 -> L31 -> L21 -> 17 -> 23 -> L5 -> 5 -> L2 -> CS3 -> L3 -> 57 -> L23 -> L24 -> L37 -> CS22 -> L46 -> 4 -> CS18 -> L29 -> CS18 -> L22 -> L16 -> L17 -> L40 -> CS29 -> L4 -> CS29 -> 34 -> 38 -> L16 -> L22 -> L16 -> L17 -> L40 -> L45 -> 38 -> L16 -> 38 -> L45 -> 20 -> L38 -> CS10 -> L47 -> L13 -> CS24 -> L7 -> 12 -> 43 -> 27 -> L18 -> CS5 -> L27 -> 29 -> CS19 -> CS13 -> L56 -> L57 -> L13 -> CS24 -> L7 -> CS27 -> L54 -> L12 -> L54 -> CS27 -> 10 -> L58 -> 10 -> CS27 -> 12 -> 43 -> 27 -> L18 -> CS14 -> L18 -> CS5 -> L59 -> CS5 -> L27 -> 29 -> 58 -> CS17 -> L39 -> CS17 -> L34 -> 25 -> L55 -> L50 -> 58 -> CS17 -> L39 -> L30 -> CS16 -> L39 -> L28 -> L42 -> CS28 -> L28 -> CS28 -> L28 -> L39 -> L30 -> 49 -> CS19 -> CS13 -> L56 -> CS13 -> L36 -> CS13 -> CS19 -> 29 -> 58 -> L44 -> 58 -> CS17 -> L34 -> CS17 -> 58 -> 29 -> L27 -> CS5 -> L18 -> CS14 -> 3 -> L12 -> L54 -> CS27 -> L7 -> L15 -> CS24 -> L7 -> CS27 -> L54 -> 52 -> L43 -> CS23 -> 19 -> L12 -> L35 -> L48 -> 27 -> L18 -> CS14 -> L18 -> CS5 -> 48 -> CS12 -> L10 -> CS12 -> L10 -> 55 -> L25 -> CS19 -> 29 -> 58 -> L34 -> L41 -> L42 -> CS28 -> 26 -> L32 -> CS1 -> L8 -> CS18 -> L29 -> L6 -> L29 -> CS18 -> L46 -> CS22 -> L37 -> L26 -> CS20 -> 41 -> 36 -> 9 -> L20 -> 9 -> CS8 -> 9 -> L53 -> 1 -> L33 -> 1 -> D

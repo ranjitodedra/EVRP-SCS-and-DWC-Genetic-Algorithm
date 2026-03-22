@@ -4,6 +4,7 @@ import random
 import copy
 import statistics
 import os
+import time
 import multiprocessing
 from typing import List, Tuple, Optional
 
@@ -270,8 +271,10 @@ def _run_one(args):
     """Execute a single GA run — top-level function for pickling."""
     graph, run_idx, base_seed, verbose, kwargs = args
     seed = base_seed + run_idx
+    start = time.perf_counter()
     best, log = evolve(graph, seed=seed, verbose=verbose, **kwargs)
-    return (run_idx, best, log)
+    elapsed = time.perf_counter() - start
+    return (run_idx, best, log, elapsed)
 
 
 def run_independent(graph: Graph,
@@ -285,7 +288,7 @@ def run_independent(graph: Graph,
     Returns
     -------
     all_results : list[(RouteResult, list[dict])]
-        Each entry is (best_result, gen_log) from one run.
+        Each entry is (best_result, gen_log, elapsed_seconds) from one run.
     """
     if config.PARALLEL_RUNS and n_runs > 1:
         workers = min(_get_num_workers(), n_runs)
@@ -306,12 +309,13 @@ def run_independent(graph: Graph,
             # Sort by run index to preserve deterministic ordering
             raw.sort(key=lambda t: t[0])
             all_results = []
-            for run_idx, best, log in raw:
+            for run_idx, best, log, run_elapsed in raw:
                 if verbose:
                     print(f"  Run {run_idx + 1}/{n_runs}  "
                           f"best fitness: {best.fitness:.4f}  "
-                          f"feasible: {best.is_feasible}")
-                all_results.append((best, log))
+                          f"feasible: {best.is_feasible}  "
+                          f"runtime: {run_elapsed:.2f}s")
+                all_results.append((best, log, run_elapsed))
             return all_results
         except Exception:
             if verbose:
@@ -326,11 +330,14 @@ def run_independent(graph: Graph,
             print(f"  Run {run + 1}/{n_runs}  (seed={seed})")
             print(f"{'='*60}")
 
+        start = time.perf_counter()
         best, log = evolve(graph, seed=seed, verbose=verbose, **kwargs)
-        all_results.append((best, log))
+        run_elapsed = time.perf_counter() - start
+        all_results.append((best, log, run_elapsed))
 
         if verbose:
             print(f"  Run {run + 1} best fitness: {best.fitness:.4f}  "
-                  f"feasible: {best.is_feasible}")
+                  f"feasible: {best.is_feasible}  "
+                  f"runtime: {run_elapsed:.2f}s")
 
     return all_results

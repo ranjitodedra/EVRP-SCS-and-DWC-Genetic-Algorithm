@@ -128,10 +128,10 @@ def write_aggregate_summary(all_results: list,
     """
     Write aggregate statistics across all independent runs.
 
-    *all_results* is a list of (RouteResult, gen_log) tuples.
+    *all_results* is a list of (RouteResult, gen_log, run_elapsed_seconds) tuples.
     """
     os.makedirs(os.path.dirname(filepath) if os.path.dirname(filepath) else ".", exist_ok=True)
-    fits = [r.fitness for r, _ in all_results]
+    fits = [r.fitness for r, _, _ in all_results]
     best_fit = min(fits)
     worst_fit = max(fits)
     mean_fit = sum(fits) / len(fits)
@@ -142,7 +142,7 @@ def write_aggregate_summary(all_results: list,
     
     # Extract raw objectives for statistics
     raw_objs = [r.raw_objective if r.raw_objective is not None else r.objective_value 
-                for r, _ in all_results]
+                for r, _, _ in all_results]
     best_raw = raw_objs[best_idx]
     worst_raw = max(raw_objs) if raw_objs else 0.0
     mean_raw = sum(raw_objs) / len(raw_objs) if raw_objs else 0.0

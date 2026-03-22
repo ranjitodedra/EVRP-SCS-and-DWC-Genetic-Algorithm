@@ -170,9 +170,11 @@ def main():
     start_time = time.time()
     all_results = run_independent(graph, n_runs=n_runs, verbose=True)
     elapsed = time.time() - start_time
+    per_run_runtimes = [run_elapsed for _, _, run_elapsed in all_results]
+    mean_per_run_runtime = statistics.mean(per_run_runtimes) if per_run_runtimes else 0.0
 
     # --- Save per-run outputs ---
-    for i, (best, log) in enumerate(all_results):
+    for i, (best, log, _) in enumerate(all_results):
         csv_path = os.path.join(results_dir, f"generations_run_{i + 1}.csv")
         write_generation_csv(log, csv_path)
         summary_path = os.path.join(results_dir, f"summary_run_{i + 1}.txt")
@@ -183,7 +185,7 @@ def main():
     agg_path = os.path.join(results_dir, "aggregate_summary.txt")
     write_aggregate_summary(all_results, agg_path)
 
-    best_fits = [r.fitness for r, _ in all_results]
+    best_fits = [r.fitness for r, _, _ in all_results]
     plot_boxplot(best_fits, output_dir=results_dir)
 
     # --- Console summary ---
@@ -206,7 +208,14 @@ def main():
     overall_best = all_results[overall_best_idx][0]
     print_summary(overall_best, E_bat)
 
-    print(f"\n  Runtime: {elapsed:.2f} seconds")
+    print("\n" + "=" * 60)
+    print("  PER-RUN RUNTIMES")
+    print("=" * 60)
+    for i, run_elapsed in enumerate(per_run_runtimes, start=1):
+        print(f"  Run {i}:  {run_elapsed:.2f} seconds")
+    print(f"  Mean Per-Run Runtime:  {mean_per_run_runtime:.2f} seconds")
+
+    print(f"\n  Total Runtime: {elapsed:.2f} seconds")
     print(f"  Results saved to: {os.path.abspath(results_dir)}")
     print()
 
